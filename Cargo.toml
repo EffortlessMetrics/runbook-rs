@@ -9,5 +9,5 @@ members = [
 [workspace.package]
 edition = "2021"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/runbook-rs/runbookd"
+repository = "https://github.com/EffortlessMetrics/runbook-rs"
 
