@@ -55,7 +55,7 @@ Make sure the `runbook-hooks` binary is on your `PATH` (or adjust the command in
 ### 4) Connect clients
 
 - Install the VS Code extension (see `runbook-vscode` repo)
-- Install the Logi Actions plugin (see `runbook-actions-plugin` repo)
+- Install the Logi Actions plugin (see [runbook-actions](https://github.com/EffortlessMetrics/runbook-actions))
 
 ## Config
 
